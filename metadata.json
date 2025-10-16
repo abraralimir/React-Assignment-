@@ -1,0 +1,5 @@
+{
+  "name": "React Profile Management App",
+  "description": "A comprehensive profile management application built with React, TypeScript, Redux Toolkit, and Tailwind CSS. It allows users to create, view, update, and delete their profiles, with data persisted in local storage.",
+  "requestFramePermissions": []
+}
